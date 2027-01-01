@@ -31,3 +31,8 @@ updates:
       maven:
         patterns:
           - "*"
+    # Stay on the Quarkus 3 LTS for now: still take 3.x updates, skip new majors.
+    ignore:
+      - dependency-name: "io.quarkus.platform:*"
+        update-types:
+          - "version-update:semver-major"
